@@ -912,4 +912,18 @@ window.SHAMS_I18N['ps-AF'] = {
   "sms.launch-offer-50-discount-on-installation": "د پیل ځانګړی وړاندیز: د لومړیو ۱۰ ښوونځیو لپاره د نصب په فیس کې ۵۰٪ تخفیف. تر اوسه سیستم په ۳ ښوونځیو کې نصب شوی او یوازې ۷ نور فرصتونه پاتې دي.",  // Launch offer: 50% discount on installation for the first 10 schools. 3 are already installed, 7 places left.
   "sms.the-installation-fee-is-paid-once": "د نصب فیس یوازې یو ځل، د کار په پیل کې، ورکول کېږي. د کلني ګډون فیس د هر کال په پیل کې ورکول کېږي.",  // The installation fee is paid only once, the first time. The yearly subscription is paid at the start of each year.
   "sms.plans-start-at-49-a-year": "د پلانونو بیه په کال کې له ۴۹ ډالرو پیلېږي، او د نصب فیس چې یوازې یو ځل ورکول کېږي، له ۹٬۹۵۰ افغانیو پیلېږي. د سیستم ټولې برخې په هر پلان کې شاملې دي.",  // Plans start at $49 a year, plus a one-time installation fee from 9,950 AFN. Every plan includes all modules.
+  /* ---- supermarket POS and travel agency ERP ---- */
+  "home.supermarket-pos": "د شمس ټکنالوژۍ ټیم د سوپرمارکېټ POS",  // Shams Technology Team Supermarket POS
+  "home.supermarket-pos-description": "د سوپرمارکېټونو د خرڅلاو او مدیریت سیستم.",  // A point-of-sale and management system for supermarkets.
+  "home.supermarket-pos-illustration": "د سوپرمارکېټ د خرڅلاو سیستم انځور",  // Supermarket point-of-sale illustration
+  "home.supermarket-pos-category": "د سوپرمارکېټ د خرڅلاو سیستم (POS)",  // Supermarket POS
+  "home.travel-agency-erp": "د شمس ټکنالوژۍ ټیم د سفر ادارې ERP",  // Shams Technology Team Travel Agency ERP
+  "home.travel-agency-erp-description": "د سفر ادارې د چارو لپاره ERP سیستم.",  // An ERP system for travel agency operations.
+  "home.travel-agency-erp-illustration": "د سفر ادارې ERP انځور",  // Travel agency ERP illustration
+  "home.travel-agency-erp-category": "د سفر ادارې ERP",  // Travel Agency ERP
+  "proj.project-overview": "د پروژې پېژندنه",  // Project overview
+  "proj.project-details-from-repository": "د پروژې جزییات او د سرچینې کوډ په تړلي GitHub زېرمتون کې شته.",  // Project details and source code are available in the linked GitHub repository.
+  "proj.view-source-repository": "د سرچینې کوډ زېرمتون وګورئ",  // View source repository
+  "proj.source": "سرچینه",  // Source
+  "proj.view-on-github": "په GitHub کې یې وګورئ",  // View on GitHub
 };

@@ -912,4 +912,18 @@ window.SHAMS_I18N['fa-AF'] = {
   "sms.launch-offer-50-discount-on-installation": "پیشنهاد ویژهٔ آغاز کار: ۵۰٪ تخفیف در فیس نصب برای ۱۰ مکتب اول. تا حال سیستم در ۳ مکتب نصب شده و تنها ۷ فرصت دیگر باقی مانده است.",  // Launch offer: 50% discount on installation for the first 10 schools. 3 are already installed, 7 places left.
   "sms.the-installation-fee-is-paid-once": "فیس نصب فقط یک بار، در آغاز کار، پرداخت می‌شود. فیس اشتراک سالانه در آغاز هر سال پرداخت می‌شود.",  // The installation fee is paid only once, the first time. The yearly subscription is paid at the start of each year.
   "sms.plans-start-at-49-a-year": "قیمت پلان‌ها از ۴۹ دالر در سال شروع می‌شود، به‌علاوهٔ فیس نصب که فقط یک بار پرداخت می‌شود و از ۹٬۹۵۰ افغانی آغاز می‌گردد. همهٔ بخش‌های سیستم در هر پلان شامل است.",  // Plans start at $49 a year, plus a one-time installation fee from 9,950 AFN. Every plan includes all modules.
+  /* ---- supermarket POS and travel agency ERP ---- */
+  "home.supermarket-pos": "سیستم POS سوپرمارکت تیم تکنالوژی شمس",  // Shams Technology Team Supermarket POS
+  "home.supermarket-pos-description": "سیستم فروش و مدیریت برای سوپرمارکت‌ها.",  // A point-of-sale and management system for supermarkets.
+  "home.supermarket-pos-illustration": "تصویرسازی سیستم فروش سوپرمارکت",  // Supermarket point-of-sale illustration
+  "home.supermarket-pos-category": "سیستم فروش سوپرمارکت (POS)",  // Supermarket POS
+  "home.travel-agency-erp": "ERP آژانس مسافرتی تیم تکنالوژی شمس",  // Shams Technology Team Travel Agency ERP
+  "home.travel-agency-erp-description": "سیستم ERP برای کارهای آژانس مسافرتی.",  // An ERP system for travel agency operations.
+  "home.travel-agency-erp-illustration": "تصویرسازی ERP آژانس مسافرتی",  // Travel agency ERP illustration
+  "home.travel-agency-erp-category": "ERP آژانس مسافرتی",  // Travel Agency ERP
+  "proj.project-overview": "معرفی پروژه",  // Project overview
+  "proj.project-details-from-repository": "جزئیات پروژه و کود منبع در مخزن GitHub پیوندشده موجود است.",  // Project details and source code are available in the linked GitHub repository.
+  "proj.view-source-repository": "دیدن مخزن کود منبع",  // View source repository
+  "proj.source": "منبع",  // Source
+  "proj.view-on-github": "دیدن در GitHub",  // View on GitHub
 };
