@@ -483,6 +483,9 @@ window.SHAMS_I18N['ps-AF'] = {
   "sms.gawhar-academy": "ګوهر اکاډمي",
   "sms.gawhar-academy-logo": "د ګوهر اکاډمۍ لوګو",
   "sms.gawhar-academy-installation": "موږ د شمس ټکنالوژۍ ټیم د ښوونځیو د مدیریت سیستم په ګوهر اکاډمۍ کې نصب کړ. دا د انګلیسي ژبې او کمپیوټر د زده کړې اکاډمي ده او اوس کولای شي زده‌کوونکي، ټولګي، حاضري او فیسونه په یوه سیستم کې اداره کړي.",
+  "sms.osman-yawar-private-school": "د عثمان یاور خصوصي ښوونځی",
+  "sms.osman-yawar-private-school-logo": "د عثمان یاور خصوصي ښوونځي لوګو",
+  "sms.osman-yawar-private-school-installation": "موږ د عثمان یاور خصوصي ښوونځي مدیریت د شمس ټکنالوژۍ ټیم د ښوونځیو د مدیریت سیستم له لارې ډیجیټل کړ، ترڅو دا ښوونځی وکولای شي زده‌کوونکي، ټولګي، حاضري، ازموینې او فیسونه په یوه سیستم کې اداره کړي.",
   "sms.questions-from": "د ښوونځیو ",  // Questions from REVIEW: FAQ heading split across two styled words: Dari "سوالات | مکاتب", Pashto "د ښوونځیو | پوښتنې".
   "sms.schools": "پوښتنې",  // schools
   "sms.if-your-question-is-not": "که د خپلې پوښتنې ځواب مو دلته ونه موند، له موږ سره اړیکه ونیسئ، ځواب به یې درکړو.",  // If your question is not answered here, contact us and we will reply.
@@ -909,7 +912,7 @@ window.SHAMS_I18N['ps-AF'] = {
   "sms.one-time-installation-14-950": "د نصب فیس (یوازې یو ځل): ۱۴٬۹۵۰ افغانۍ",  // One-time installation: 14,950 AFN
   "sms.one-time-installation-19-950": "د نصب فیس (یوازې یو ځل): ۱۹٬۹۵۰ افغانۍ",  // One-time installation: 19,950 AFN
   "sms.installation-priced-per-branch": "د نصب فیس د هرې څانګې لپاره جلا ټاکل کېږي",  // Installation priced per branch
-  "sms.launch-offer-50-discount-on-installation": "د پیل ځانګړی وړاندیز: د لومړیو ۱۰ ښوونځیو لپاره د نصب په فیس کې ۵۰٪ تخفیف. تر اوسه سیستم په ۳ ښوونځیو کې نصب شوی او یوازې ۷ نور فرصتونه پاتې دي.",  // Launch offer: 50% discount on installation for the first 10 schools. 3 are already installed, 7 places left.
+  "sms.launch-offer-50-discount-on-installation": "د پیل ځانګړی وړاندیز: د لومړیو ۱۰ ښوونځیو لپاره د نصب په فیس کې ۵۰٪ تخفیف. تر اوسه سیستم په ۴ ښوونځیو کې نصب شوی او یوازې ۶ نور فرصتونه پاتې دي.",  // Launch offer: 50% discount on installation for the first 10 schools. 3 are already installed, 7 places left.
   "sms.the-installation-fee-is-paid-once": "د نصب فیس یوازې یو ځل، د کار په پیل کې، ورکول کېږي. د کلني ګډون فیس د هر کال په پیل کې ورکول کېږي.",  // The installation fee is paid only once, the first time. The yearly subscription is paid at the start of each year.
   "sms.plans-start-at-49-a-year": "د پلانونو بیه په کال کې له ۴۹ ډالرو پیلېږي، او د نصب فیس چې یوازې یو ځل ورکول کېږي، له ۹٬۹۵۰ افغانیو پیلېږي. د سیستم ټولې برخې په هر پلان کې شاملې دي.",  // Plans start at $49 a year, plus a one-time installation fee from 9,950 AFN. Every plan includes all modules.
   "proj.project-overview": "د پروژې پېژندنه",  // Project overview

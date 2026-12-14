@@ -483,6 +483,9 @@ window.SHAMS_I18N['fa-AF'] = {
   "sms.gawhar-academy": "اکادمی گوهر",
   "sms.gawhar-academy-logo": "لوگوی اکادمی گوهر",
   "sms.gawhar-academy-installation": "سیستم مدیریت مکاتب تیم تکنالوژی شمس را در اکادمی گوهر، مرکز آموزش زبان انگلیسی و کمپیوتر، نصب کردیم تا این اکادمی بتواند شاگردان، صنف‌ها، حاضری و فیس‌ها را در یک سیستم مدیریت کند.",
+  "sms.osman-yawar-private-school": "مکتب خصوصی عثمان یاور",
+  "sms.osman-yawar-private-school-logo": "لوگوی مکتب خصوصی عثمان یاور",
+  "sms.osman-yawar-private-school-installation": "مدیریت مکتب خصوصی عثمان یاور را با سیستم مدیریت مکاتب تیم تکنالوژی شمس دیجیتلی ساختیم تا این مکتب بتواند شاگردان، صنف‌ها، حاضری، امتحانات و فیس‌ها را در یک سیستم مدیریت کند.",
   "sms.questions-from": "سوالات ",  // Questions from REVIEW: FAQ heading split across two styled words: Dari "سوالات | مکاتب", Pashto "د ښوونځیو | پوښتنې".
   "sms.schools": "مکاتب",  // schools
   "sms.if-your-question-is-not": "اگر پاسخ سوال خود را این‌جا نیافتید، با ما تماس بگیرید تا پاسخ دهیم.",  // If your question is not answered here, contact us and we will reply.
@@ -909,7 +912,7 @@ window.SHAMS_I18N['fa-AF'] = {
   "sms.one-time-installation-14-950": "فیس نصب (فقط یک بار): ۱۴٬۹۵۰ افغانی",  // One-time installation: 14,950 AFN
   "sms.one-time-installation-19-950": "فیس نصب (فقط یک بار): ۱۹٬۹۵۰ افغانی",  // One-time installation: 19,950 AFN
   "sms.installation-priced-per-branch": "فیس نصب برای هر شعبه جداگانه تعیین می‌شود",  // Installation priced per branch
-  "sms.launch-offer-50-discount-on-installation": "پیشنهاد ویژهٔ آغاز کار: ۵۰٪ تخفیف در فیس نصب برای ۱۰ مکتب اول. تا حال سیستم در ۳ مکتب نصب شده و تنها ۷ فرصت دیگر باقی مانده است.",  // Launch offer: 50% discount on installation for the first 10 schools. 3 are already installed, 7 places left.
+  "sms.launch-offer-50-discount-on-installation": "پیشنهاد ویژهٔ آغاز کار: ۵۰٪ تخفیف در فیس نصب برای ۱۰ مکتب اول. تا حال سیستم در ۴ مکتب نصب شده و تنها ۶ فرصت دیگر باقی مانده است.",  // Launch offer: 50% discount on installation for the first 10 schools. 3 are already installed, 7 places left.
   "sms.the-installation-fee-is-paid-once": "فیس نصب فقط یک بار، در آغاز کار، پرداخت می‌شود. فیس اشتراک سالانه در آغاز هر سال پرداخت می‌شود.",  // The installation fee is paid only once, the first time. The yearly subscription is paid at the start of each year.
   "sms.plans-start-at-49-a-year": "قیمت پلان‌ها از ۴۹ دالر در سال شروع می‌شود، به‌علاوهٔ فیس نصب که فقط یک بار پرداخت می‌شود و از ۹٬۹۵۰ افغانی آغاز می‌گردد. همهٔ بخش‌های سیستم در هر پلان شامل است.",  // Plans start at $49 a year, plus a one-time installation fee from 9,950 AFN. Every plan includes all modules.
   "proj.project-overview": "معرفی پروژه",  // Project overview
