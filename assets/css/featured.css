@@ -470,8 +470,8 @@
 .erp-hub-intro { max-width: 790px; margin: 0 auto 42px; }
 .erp-hub-intro h1 { color: var(--heading-color); font-size: clamp(32px, 4vw, 48px); font-weight: 800; margin: 10px 0 14px; }
 .erp-hub-intro .sms-lead { margin: 0 auto; color: var(--muted); }
-.erp-hub-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.erp-product-card { overflow: hidden; min-width: 0; border: 1px solid var(--line); border-radius: 20px; background: var(--surface-color); color: inherit; box-shadow: 0 22px 55px -38px rgba(3, 43, 105, .45); transition: transform .25s ease, box-shadow .25s ease; }
+.erp-hub-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+.erp-product-card { flex: 0 0 calc((100% - 48px) / 3); overflow: hidden; min-width: 0; border: 1px solid var(--line); border-radius: 20px; background: var(--surface-color); color: inherit; box-shadow: 0 22px 55px -38px rgba(3, 43, 105, .45); transition: transform .25s ease, box-shadow .25s ease; }
 .erp-product-card:hover { transform: translateY(-6px); box-shadow: 0 28px 60px -34px rgba(3, 43, 105, .55); color: inherit; }
 .erp-product-card:focus-visible { outline: 3px solid var(--accent-color); outline-offset: 4px; }
 .erp-product-media { height: 205px; overflow: hidden; background: #edf3fb; border-bottom: 1px solid var(--line); }
@@ -513,13 +513,14 @@
 :root[data-theme="dark"] .erp-product-media { background: #202d40; }
 :root[data-theme="dark"] .erp-product-media, :root[data-theme="dark"] .erp-screenshot-grid img { background: #202d40; }
 @media (max-width: 991px) {
-  .erp-hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .erp-product-card { flex-basis: calc((100% - 24px) / 2); }
   .erp-detail-lead { grid-template-columns: 1fr; }
   .erp-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 620px) {
   .erp-hub { padding-top: 115px; }
-  .erp-hub-grid, .erp-feature-grid, .erp-screenshot-grid { grid-template-columns: 1fr; }
+  .erp-product-card { flex-basis: 100%; }
+  .erp-feature-grid, .erp-screenshot-grid { grid-template-columns: 1fr; }
   .erp-product-media { height: 205px; padding: 10px; }
   .erp-detail-lead { padding: 23px; margin-bottom: 42px; }
   .erp-feature-grid { margin-bottom: 44px; }
